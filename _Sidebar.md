@@ -1,2 +1,2 @@
 * Home
-* * Kalahari
+ * Kalahari
